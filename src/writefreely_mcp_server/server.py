@@ -9,7 +9,7 @@ import logging
 import os
 import sys
 
-from mcp.server.fastmcp import FastMCP
+from mcp.server.mcpserver import MCPServer
 
 from . import __version__
 from .config import BASE_URL
@@ -31,7 +31,7 @@ def main() -> None:
         sys.exit(0)
 
     # Create the MCP server instance
-    mcp = FastMCP(name="writefreely")
+    mcp = MCPServer(name="writefreely")
 
     # Register a simple test tool
     @mcp.tool()
