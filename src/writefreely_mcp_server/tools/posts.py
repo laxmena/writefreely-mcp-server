@@ -4,7 +4,7 @@ Post management tools for WriteFreely MCP server.
 
 import logging
 
-from mcp.server.fastmcp import FastMCP
+from mcp.server.mcpserver import MCPServer
 
 from ..api_client import (
     WriteAsError,
@@ -22,7 +22,7 @@ from ..config import BASE_URL, get_access_token
 logger = logging.getLogger(__name__)
 
 
-def register_tools(mcp: FastMCP) -> None:
+def register_tools(mcp: MCPServer) -> None:
     """Register post management tools with the MCP server."""
 
     @mcp.tool()
